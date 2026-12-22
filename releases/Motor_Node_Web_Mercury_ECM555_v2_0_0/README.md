@@ -43,7 +43,7 @@ Validation of v2.0.0 is scoped to the ECU simulator/CANable bench chain, the phy
 |---|---|
 | [`firmware/`](firmware/README.md) | Arduino IDE-ready frozen Motor Node Web Mercury ECM555 v2.0.0 source |
 
-The shared SmartCraft startup behavior is documented in [SmartCraft Session Authorization](../../SMARTCRAFT_SESSION_AUTHORIZATION.md). The previous Motor Node Web v1.0.0 release is retained under [`archive/Motor_Node_Web_v1_0_0/`](../../archive/Motor_Node_Web_v1_0_0/README.md).
+The shared SmartCraft startup behavior is documented in [SmartCraft Session Authorization](../../SMARTCRAFT_SESSION_AUTHORIZATION.md).
 
 ## License and safety
 
