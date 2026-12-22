@@ -99,7 +99,7 @@ The Instrument Node uses a CAN transceiver for NMEA 2000 communication.
 
 This is currently part of the development setup.
 
-The final NMEA 2000 firmware is still under development.
+The [Instrument Node Display + NMEA 2000 firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) is available; final physical NMEA 2000 verification remains pending.
 
 As with the Motor Node, the ESP32 GPIO pins must not be connected directly to CAN-H or CAN-L.
 
@@ -248,14 +248,9 @@ OLED I2C address:
 
 This page documents the inexpensive mockup hardware used during CraftBridge development.
 
-The following are not yet released:
+The [Universal Node RevA](hardware/Universal_Node_RevA/) design, prototype production files and enclosure design are available with their documented verification status. The [Instrument Node firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) is released with physical NMEA 2000 verification pending.
 
-- final CraftBridge PCB
-- production BOM
-- production wiring harness
-- enclosure
-- permanent marine installation instructions
-- final Instrument Node / NMEA 2000 firmware
+Production wiring harness, manufactured PCB and permanent marine installation acceptance remain pending.
 
 The mockup setup is intended for:
 

@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "CraftBridge")(type "KiCad")(uri "${KIPRJMOD}/CraftBridge.kicad_sym")(options "")(descr "Project-local embedded symbols"))
+)

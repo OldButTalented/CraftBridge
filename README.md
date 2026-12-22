@@ -4,20 +4,17 @@ CraftBridge is an independent open-source implementation for accessing selected 
 
 ## What you can use today
 
-- **Motor Node Web Mercury ECM555 v2.0.0:** released
-- **Web interface:** available
-- **ESP-NOW output:** available
-- **CraftBridge Node Identity:** available
-- **Instrument Node:** under development
-- **NMEA 2000 output:** not released yet
-- **Hardware, PCB and BOM:** not released yet
+- Motor Node firmware for Mercury ECM555 and MerCruiser ECM0718.
+- Web engine dashboard and ESP-NOW Motor Node output.
+- Instrument Node Display + NMEA 2000 firmware and Node Identity pairing tool.
+- Universal Node RevA PCB design, JLCPCB production package and printed enclosure files.
 
 ## SmartCraft ECU compatibility
 
 | ECU family | Reference engine | Other potential engine models | Offline verification | Physical standalone test | Motor Node firmware |
 |---|---|---|---|---|---|
 | [Mercury ECM-555](docs/smartcraft-session-authorization-mercury-ecm555.md) | Mercury 40 EFI (2006) | Under investigation | VERIFIED | VERIFIED | [v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/) |
-| [MerCruiser ECM0718](docs/smartcraft-session-authorization-mercruiser-ecm0718.md)* | MerCruiser 350 MAG MPI Bravo FWC | Under investigation | VERIFIED (35/35) | PHYSICAL TEST PENDING | Test version planned |
+| [MerCruiser ECM0718](docs/smartcraft-session-authorization-mercruiser-ecm0718.md)* | MerCruiser 350 MAG MPI Bravo FWC | Under investigation | VERIFIED (35/35 challenges; 11/11 startup replays) | PHYSICAL TEST PENDING | [v2.0.0](releases/Motor_Node_Web_MerCruiser_ECM0718_v2_0_0/) |
 
 *ECM0718 identification is preliminary.*
 
@@ -25,27 +22,36 @@ CraftBridge is an independent open-source implementation for accessing selected 
 
 | Artifact | Status | Scope |
 |---|---|---|
-| [Motor Node Web Mercury ECM555 v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/) | **Released / Frozen** | SmartCraft/Web plus ESP-NOW output for Instrument Node communication |
-| [Instrument node](releases/Instrument_Node/)| **Development** | ESP-NOW input, display and NMEA 2000 output |
-| [CraftBridge Node Identity](releases/CraftBridge_Node_Identity/) | **Released / Frozen** | Reads ESP32-S3 Base, STA and SoftAP MAC addresses for compile-time ESP-NOW pairing |
+| [Motor Node Web Mercury ECM555 v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/) | **Released / Frozen** | Physically verified within the documented Motor Node bench acceptance scope; SmartCraft/Web and ESP-NOW |
+| [Motor Node Web MerCruiser ECM0718 v2.0.0](releases/Motor_Node_Web_MerCruiser_ECM0718_v2_0_0/) | **Released / Offline verified / Physical standalone verification pending** | MerCruiser SmartCraft/Web and ESP-NOW |
+| [Instrument Node Display + NMEA 2000 v1.0.0](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) | **Released / ESP-NOW and display verified / Physical NMEA 2000 verification pending** | ESP-NOW input, local OLED display and NMEA 2000 output |
+| [CraftBridge Node Identity](releases/CraftBridge_Node_Identity/) | **Released / Verified** | Reads ESP32-S3 Base, STA and SoftAP MAC addresses for compile-time ESP-NOW pairing |
 
+## Hardware and enclosure
+
+| Package | Status |
+|---|---|
+| [Universal Node RevA](hardware/Universal_Node_RevA/) / [PCB design](hardware/Universal_Node_RevA/PCB/KiCad/) | **Design released / Prototype manufacturing and physical validation pending** |
+| [JLCPCB production package](hardware/Universal_Node_RevA/PCB/JLCPCB/) | **Available / First order and assembly validation pending** |
+| [Enclosure](hardware/Universal_Node_RevA/Enclosure/) | **Printed and tested. Final fit with manufactured RevA PCB pending.** |
+
+The RevA schematic, routed PCB and production package have been reconciled and verified. Review the [PCB verification findings](hardware/Universal_Node_RevA/PCB/) concerning previously accepted courtyard and thermal-via manufacturing considerations before a first order.
 
 ## Product status
 
-Motor Node Web Mercury ECM555 v2.0.0 is the current Motor Node firmware. Instrument Node ESP-NOW reception and OLED display are physically validated; Instrument Node NMEA 2000 remains under development.
+The Motor Node variants use the common SmartCraft, Web and ESP-NOW architecture with ECU-specific session logic. The Instrument Node displays normalized motor data and publishes the supported NMEA 2000 PGNs. The recorded end-to-end NMEA 2000 bench chain passed; final physical plotter/installation verification remains pending.
 
-The shared technical reference for the session startup is [SmartCraft Session Authorization](SMARTCRAFT_SESSION_AUTHORIZATION.md).
+The shared technical reference for session startup is [SmartCraft Session Authorization](SMARTCRAFT_SESSION_AUTHORIZATION.md).
 
-The shared hardware platform is not released. Schematics, PCB, CAD, BOM and production files will be published later when complete and validated.
 ## Choose a path
 
-### Just want one?
+### Build a development setup
 
-Assembled PCBA, flashing and installation material are not available yet because the shared hardware platform remains under development. Use the current published Motor Node firmware only with compatible development hardware and the documented safety constraints.
+The [mockup parts list](MOCKUP_PARTS_LIST.md) describes the development hardware. Choose the [Mercury ECM555](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/) or [MerCruiser ECM0718](releases/Motor_Node_Web_MerCruiser_ECM0718_v2_0_0/) Motor Node firmware according to ECU compatibility. Use the [Instrument Node firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) and [Node Identity tool](releases/CraftBridge_Node_Identity/) for local display, NMEA 2000 and pairing. The Motor Node and Instrument Node releases include source and Arduino build settings.
 
-### Want to build or modify it?
+### Manufacture a prototype
 
-Current Motor Node firmware is available under [`releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/`](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/), and the pairing identity tool is under [`releases/CraftBridge_Node_Identity/`](releases/CraftBridge_Node_Identity/). Open hardware and production sources will be added after the shared platform is validated.
+The [Universal Node RevA](hardware/Universal_Node_RevA/) includes editable KiCad design files, project-specific libraries, [JLCPCB Gerbers/BOM/CPL](hardware/Universal_Node_RevA/PCB/JLCPCB/) and [enclosure CAD and 3D-print files](hardware/Universal_Node_RevA/Enclosure/). Review the documented manufacturing and electrical checks before a first prototype order. Assembled and installation-validated production hardware remains pending.
 
 ## Test your Mercury / Add your ECU
 
