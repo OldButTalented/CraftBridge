@@ -12,6 +12,15 @@ CraftBridge is an independent open-source implementation for accessing selected 
 - **NMEA 2000 output:** not released yet
 - **Hardware, PCB and BOM:** not released yet
 
+## SmartCraft ECU compatibility
+
+| ECU family | Reference engine | Other potential engine models | Offline verification | Physical standalone test | Motor Node firmware |
+|---|---|---|---|---|---|
+| [Mercury ECM-555](docs/smartcraft-session-authorization-mercury-ecm555.md) | Mercury 40 EFI (2006) | Under investigation | VERIFIED | VERIFIED | [v2.0.0](releases/Motor_Node_Web_v2_0_0/README.md) |
+| [MerCruiser ECM0718](docs/smartcraft-session-authorization-mercruiser-ecm0718.md)* | MerCruiser 350 MAG MPI Bravo FWC | Under investigation | VERIFIED (35/35) | PHYSICAL TEST PENDING | Test version planned |
+
+*ECM0718 identification is preliminary.*
+
 ## Current releases
 
 | Artifact | Status | Scope |
