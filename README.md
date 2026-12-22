@@ -16,7 +16,7 @@ CraftBridge is an independent open-source implementation for accessing selected 
 
 | ECU family | Reference engine | Other potential engine models | Offline verification | Physical standalone test | Motor Node firmware |
 |---|---|---|---|---|---|
-| [Mercury ECM-555](docs/smartcraft-session-authorization-mercury-ecm555.md) | Mercury 40 EFI (2006) | Under investigation | VERIFIED | VERIFIED | [v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/README.md) |
+| [Mercury ECM-555](docs/smartcraft-session-authorization-mercury-ecm555.md) | Mercury 40 EFI (2006) | Under investigation | VERIFIED | VERIFIED | [v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/) |
 | [MerCruiser ECM0718](docs/smartcraft-session-authorization-mercruiser-ecm0718.md)* | MerCruiser 350 MAG MPI Bravo FWC | Under investigation | VERIFIED (35/35) | PHYSICAL TEST PENDING | Test version planned |
 
 *ECM0718 identification is preliminary.*
@@ -25,9 +25,9 @@ CraftBridge is an independent open-source implementation for accessing selected 
 
 | Artifact | Status | Scope |
 |---|---|---|
-| [Motor Node Web Mercury ECM555 v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/README.md) | **Released / Frozen** | SmartCraft/Web plus ESP-NOW output for Instrument Node communication |
-| [Instrument node](releases/Instrument_Node/README.md)| **Development** | ESP-NOW input, display and NMEA 2000 output |
-| [CraftBridge Node Identity](releases/CraftBridge_Node_Identity/README.md) | **Released / Frozen** | Reads ESP32-S3 Base, STA and SoftAP MAC addresses for compile-time ESP-NOW pairing |
+| [Motor Node Web Mercury ECM555 v2.0.0](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/) | **Released / Frozen** | SmartCraft/Web plus ESP-NOW output for Instrument Node communication |
+| [Instrument node](releases/Instrument_Node/)| **Development** | ESP-NOW input, display and NMEA 2000 output |
+| [CraftBridge Node Identity](releases/CraftBridge_Node_Identity/) | **Released / Frozen** | Reads ESP32-S3 Base, STA and SoftAP MAC addresses for compile-time ESP-NOW pairing |
 
 
 ## Product status
@@ -45,7 +45,7 @@ Assembled PCBA, flashing and installation material are not available yet because
 
 ### Want to build or modify it?
 
-Current Motor Node firmware is available under [`releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/`](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/README.md), and the pairing identity tool is under [`releases/CraftBridge_Node_Identity/`](releases/CraftBridge_Node_Identity/README.md). Open hardware and production sources will be added after the shared platform is validated.
+Current Motor Node firmware is available under [`releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/`](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/), and the pairing identity tool is under [`releases/CraftBridge_Node_Identity/`](releases/CraftBridge_Node_Identity/). Open hardware and production sources will be added after the shared platform is validated.
 
 ## Test your Mercury / Add your ECU
 

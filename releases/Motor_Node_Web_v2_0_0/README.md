@@ -23,7 +23,7 @@ ESP-NOW characteristics:
 - Transmission interval: `250 ms` (`4 Hz`)
 - Peer configuration: compile time
 
-Before building, replace `kEspNowPeerMac` in `firmware/CraftBridge_Motor_Node_Web_v2_0_0/Config.h` with your Instrument Node **STA MAC**. Use [CraftBridge Node Identity](../CraftBridge_Node_Identity/README.md) to read it. The non-zero MAC currently present in the frozen source is a device-specific development/test configuration and must not be used for another device.
+Before building, replace `kEspNowPeerMac` in `firmware/CraftBridge_Motor_Node_Web_v2_0_0/Config.h` with your Instrument Node **STA MAC**. Use [CraftBridge Node Identity](../CraftBridge_Node_Identity/) to read it. The non-zero MAC currently present in the frozen source is a device-specific development/test configuration and must not be used for another device.
 
 The packet contains normalized RPM, coolant temperature, runtime hours, oil pressure, battery voltage, fuel flow, boot-relative fuel used and boot-relative trip time. It does not bridge raw SmartCraft CAN frames.
 
@@ -41,7 +41,7 @@ Validation of v2.0.0 is scoped to the ECU simulator/CANable bench chain, the phy
 
 | Path | Contents |
 |---|---|
-| [`firmware/`](firmware/README.md) | Arduino IDE-ready frozen Motor Node Web v2.0.0 source |
+| [`firmware/`](firmware/) | Arduino IDE-ready frozen Motor Node Web v2.0.0 source |
 
 The shared SmartCraft startup behavior is documented in [SmartCraft Session Authorization](../../SMARTCRAFT_SESSION_AUTHORIZATION.md). The previous Motor Node Web v1.0.0 release is retained under [`archive/Motor_Node_Web_v1_0_0/`](../../archive/Motor_Node_Web_v1_0_0/README.md).
 
