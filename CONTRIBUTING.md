@@ -12,7 +12,7 @@ Contributions are welcome when they improve the reproducible standalone Motor No
 
 ## Controlled SmartCraft input boundary
 
-[SmartCraft Input Contract 1.3.0](archive/Motor_Node_Web_v1_0_0/docs/SMARTCRAFT_INPUT_CONTRACT.md) is the sole authoritative source for concrete SmartCraft input definitions. Contributions may implement its Verified mappings but must not duplicate competing CAN/page/byte definitions elsewhere. A change to the contract requires new verified SmartCraft evidence and a versioned contract revision.
+[SmartCraft Input Contract 1.3.0](https://github.com/OldButTalented/CraftBridge/blob/3A-fw-v1.0.0/releases/3A/docs/SMARTCRAFT_INPUT_CONTRACT.md) is the sole authoritative source for concrete SmartCraft input definitions. Contributions may implement its Verified mappings but must not duplicate competing CAN/page/byte definitions elsewhere. A change to the contract requires new verified SmartCraft evidence and a versioned contract revision.
 
 Results from other ECU variants should be reported as separate compatibility evidence; they must not weaken or silently generalize the tested-ECU baseline.
 
