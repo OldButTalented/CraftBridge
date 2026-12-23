@@ -1,22 +1,22 @@
 CraftBridge Universal Node RevA - JLCPCB upload package
 
+BOARD
+- Two copper layers, 80 x 40 x 1.6 mm.
+
 FILES TO UPLOAD
-- Gerbers.zip: upload as the PCB fabrication Gerber/drill archive.
-- BOM.csv: upload as the PCB assembly BOM.
-- CPL.csv: upload as the component placement / pick-and-place file.
+- Gerbers.zip: PCB fabrication Gerber/drill archive.
+- BOM.csv: PCB assembly BOM.
+- CPL.csv: component placement / pick-and-place file (37 top-side components).
 
-J7 ASSEMBLY
-- J7 is JST B8B-XH-A, a vertical through-hole connector.
-- J7 remains in the KiCad design and master BOM.
-- J7 is USER_INSTALL and is excluded from JLCPCB BOM.csv and CPL.csv.
-
-DNP EXCLUSIONS
-- L2, R16, R17 and RTERM1 (formerly RTERM) are intentionally DNP and are excluded from both BOM.csv and CPL.csv.
+ASSEMBLY
+- J7 is JST B8B-XH-A, a vertical through-hole connector, USER_INSTALL.
+- L2, R16, R17 and RTERM1 are intentionally DNP.
+- J7 and the four DNP components are excluded from BOM.csv and CPL.csv.
+- R4/R5 CAN bypass links and R10-R15 display links are fitted.
 
 PART MATCHING
-- Exact manufacturer part numbers are included in BOM.csv.
-- LCSC part numbers are locked for L1 and C4/C5. Existing blank LCSC fields for all other parts are unchanged; match their listed exact manufacturer part numbers during JLCPCB's component review. Do not substitute without engineering approval.
-VERIFICATION 2026-12-22
-- Generated from the reconciled RevA PCB. All 37 references and positions match the prior CPL; CPL content unchanged.
-- J6 and U1 local footprint names updated in BOM. Previously approved MPNs and LCSC numbers unchanged.
-- Before first order, review the documented two previously accepted courtyard overlaps and thermal-via process with JLCPCB. See RevA correction report.
+- Match exact manufacturer part numbers in BOM.csv. LCSC part numbers are specified for L1 and C4/C5. Confirm availability and component matching before ordering.
+
+PRODUCTION REVIEW
+- Confirm J6/U4 and J6/U5 courtyard clearance and U1 thermal via-in-pad process with JLCPCB.
+- First order, assembly and electrical validation remain pending.

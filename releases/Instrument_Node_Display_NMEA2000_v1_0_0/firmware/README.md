@@ -1,8 +1,10 @@
 # Instrument Node Display + NMEA 2000 v1.0.0 firmware
 
+## 1. Open the sketch
+
 Open [`CraftBridge_Instrument_Node_Display_NMEA2000_v1_0_0.ino`](CraftBridge_Instrument_Node_Display_NMEA2000_v1_0_0/CraftBridge_Instrument_Node_Display_NMEA2000_v1_0_0.ino) in Arduino IDE from the matching [sketch folder](CraftBridge_Instrument_Node_Display_NMEA2000_v1_0_0/).
 
-## Arduino IDE build settings
+## 2. Arduino IDE build settings
 
 | Arduino IDE option | Exact setting |
 |---|---|
@@ -19,7 +21,7 @@ Open [`CraftBridge_Instrument_Node_Display_NMEA2000_v1_0_0.ino`](CraftBridge_Ins
 | Upload Speed | `921600` |
 | Serial Monitor baud | `115200` |
 
-## Dependencies
+## 3. Dependencies
 
 Install the following third-party libraries in the Arduino sketchbook libraries folder. They retain their respective licences.
 
@@ -31,6 +33,8 @@ Install the following third-party libraries in the Arduino sketchbook libraries 
 | Adafruit SH110X | 2.1.15 |
 | Adafruit BusIO | 1.17.4 |
 
-Configure the Motor Node SoftAP MAC and display fields in `Config.h`. Use the Motor Node release matching your ECU and configure its peer MAC for the Instrument Node. Channel 6 and the normal 250 kbit/s NMEA 2000 interface are inherited.
+## 4. Configure and upload
+
+Configure the Motor Node SoftAP MAC and display fields in `Config.h`. Use the Motor Node release matching your ECU and configure its peer MAC for the Instrument Node. Use channel 6 and the 250 kbit/s NMEA 2000 interface. Select the connected board and port, compile, upload and open the serial monitor at 115200 baud.
 
 The current ESP32-S3 build and link and mapping test passed. See the [release documentation](../) for physical verification status.

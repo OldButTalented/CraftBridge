@@ -1,10 +1,10 @@
 # Contributing to CraftBridge
 
-Contributions are welcome when they improve the reproducible standalone Motor Node A/Web implementation.
+Contributions are welcome when they improve the Motor Node variants, Instrument Node and Universal Node hardware.
 
 ## Useful contributions
 
-- Motor Node A/Web firmware with pinned, reproducible builds
+- Motor Node and Instrument Node firmware with reproducible builds
 - Schematics, protected power design, PCB/layout review, and verified connector information
 - Decoder and session-state-machine tests
 - Independent SmartCraft captures and compatibility results from other engines
@@ -12,9 +12,9 @@ Contributions are welcome when they improve the reproducible standalone Motor No
 
 ## Controlled SmartCraft input boundary
 
-[SmartCraft Input Contract 1.3.0](https://github.com/OldButTalented/CraftBridge/blob/3A-fw-v1.0.0/releases/3A/docs/SMARTCRAFT_INPUT_CONTRACT.md) is the sole authoritative source for concrete SmartCraft input definitions. Contributions may implement its Verified mappings but must not duplicate competing CAN/page/byte definitions elsewhere. A change to the contract requires new verified SmartCraft evidence and a versioned contract revision.
+Use the [ECU-specific authorization documentation](SMARTCRAFT_SESSION_AUTHORIZATION.md) for session behavior and the [Mercury](releases/Motor_Node_Web_Mercury_ECM555_v2_0_0/firmware/) and [MerCruiser](releases/Motor_Node_Web_MerCruiser_ECM0718_v2_0_0/firmware/) firmware documentation for implemented measurement mappings. Changes require reproducible evidence for the affected ECU and corresponding documentation updates.
 
-Results from other ECU variants should be reported as separate compatibility evidence; they must not weaken or silently generalize the tested-ECU baseline.
+Report results from each ECU separately with their evidence and verification scope.
 
 ## Evidence requirements
 

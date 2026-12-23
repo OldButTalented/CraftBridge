@@ -2,7 +2,7 @@
 
 ## Release status
 
-- Firmware: **Released / ESP-NOW and display verified / Physical NMEA 2000 verification pending**
+- Firmware: **Released / ESP-NOW, display and NMEA 2000 bench verified / Physical plotter and installation verification pending**
 - Scope: ESP-NOW receiver, SH1107 OLED display and gateway of eight normalized engine values to NMEA 2000.
 - Hardware: CraftBridge Universal Node or compatible ESP32-S3 N16R8 development hardware.
 
@@ -38,13 +38,13 @@ The implementation converts Celsius to Kelvin, kPa to Pa and engine hours to sec
 
 | Test | Result |
 |---|---|
-| ESP32-S3 compile/link of all current sketch translation units | **PASS** |
-| Existing deterministic NMEA 2000 mapping test | **PASS** |
-| ESP-NOW RX and OLED regression | **Physically verified** (existing bench evidence) |
-| NMEA 2000 simulator-to-validator bench chain | **PASS** (existing bench evidence, PGNs 127488, 127489, 127496 and 127497) |
+| ESP32-S3 compile and link | **PASS** |
+| Deterministic NMEA 2000 mapping test | **PASS** |
+| ESP-NOW RX and OLED regression | **Bench verified** |
+| NMEA 2000 simulator-to-validator bench chain | **PASS** (PGNs 127488, 127489, 127496 and 127497) |
 | Physical NMEA 2000 verification with Garmin/ECHOMAP and final installation | **Pending** |
 
-The fresh target build compiled all three sketch translation units with Arduino-ESP32 3.3.11 and linked them against 40 cached platform/library objects. The previous physical bench chain used a CANable ECU simulator, Motor Node, Instrument Node and independent NMEA 2000 validator. All eight values were represented. Final plotter/installation acceptance remains pending.
+The physical bench chain used a CANable ECU simulator, Motor Node, Instrument Node and independent NMEA 2000 validator. All eight values were represented. Final plotter and installation verification remain pending.
 
 ## Release contents
 

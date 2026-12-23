@@ -5549,7 +5549,7 @@
 			(uuid "7bf9d8fd-3253-4fab-b2f5-6a9c3bcf4062")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C4")
 					(unit 1)
@@ -5625,7 +5625,7 @@
 			(uuid "13493daa-f50d-47ff-a115-4570f8318115")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J1")
 					(unit 1)
@@ -5701,7 +5701,7 @@
 			(uuid "46a45fe2-5395-4fe4-9632-7d10fbbe0997")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "#FLG04")
 					(unit 1)
@@ -5780,7 +5780,7 @@
 			(uuid "b1fe1441-926f-4ce6-abcf-818f21123085")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R17")
 					(unit 1)
@@ -5858,7 +5858,7 @@
 			(uuid "b13077a1-7945-46db-a763-438c1467f4c1")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C11")
 					(unit 1)
@@ -5937,7 +5937,7 @@
 			(uuid "f2ec0384-a067-43ac-8630-a14b61a844f3")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C9")
 					(unit 1)
@@ -6013,7 +6013,7 @@
 			(uuid "0d0cd110-6ec6-4142-8246-b1b65039d646")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "TP1")
 					(unit 1)
@@ -6089,7 +6089,7 @@
 			(uuid "062556d1-6b24-454a-ba0b-f298b742aa87")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J2")
 					(unit 1)
@@ -6167,7 +6167,7 @@
 			(uuid "85dee721-c6ae-4433-b7e2-0c63727969a7")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "D2")
 					(unit 1)
@@ -6246,7 +6246,7 @@
 			(uuid "cd2e4e33-0630-4750-b13a-1eac21fb06fe")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R16")
 					(unit 1)
@@ -6322,7 +6322,7 @@
 			(uuid "75e9eca3-c9df-410c-bc2f-ecb0c56adaea")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J3")
 					(unit 1)
@@ -6400,7 +6400,7 @@
 			(uuid "9e0a11a0-d5d2-452e-9a8a-29a4b65cf8ac")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C2")
 					(unit 1)
@@ -6479,7 +6479,7 @@
 			(uuid "8bb25f0a-1f08-4ef1-ac9b-3323ab780ff7")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C10")
 					(unit 1)
@@ -6558,7 +6558,7 @@
 			(uuid "986c5eb9-efbf-4d10-9dd9-777b15a7c3e9")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R4")
 					(unit 1)
@@ -6648,7 +6648,7 @@
 			(uuid "b6c0eff5-e59b-496c-afdf-87ef2c333b4d")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "U3")
 					(unit 1)
@@ -6771,7 +6771,7 @@
 			(uuid "f7dfaa39-e42f-4941-9ad9-56968fc4c85f")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "U1")
 					(unit 1)
@@ -6849,7 +6849,7 @@
 			(uuid "a4f44edb-5b05-4bc8-9446-4c60b314d24a")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R11")
 					(unit 1)
@@ -6927,7 +6927,7 @@
 			(uuid "9acd02b7-18a2-4c58-a861-2ebdf093f9f1")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R6")
 					(unit 1)
@@ -7005,7 +7005,7 @@
 			(uuid "13e78f04-f282-456a-9395-ad095de6cff6")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R7")
 					(unit 1)
@@ -7081,7 +7081,7 @@
 			(uuid "a92b10f0-495d-4752-8f5e-d711bc86cec8")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J4")
 					(unit 1)
@@ -7159,7 +7159,7 @@
 			(uuid "7059b324-61ee-46db-8239-d8a70c617688")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R13")
 					(unit 1)
@@ -7237,7 +7237,7 @@
 			(uuid "00fbac46-ba9a-4c72-a299-1ca4390afd04")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R15")
 					(unit 1)
@@ -7315,7 +7315,7 @@
 			(uuid "52b320fb-f6d7-4e60-8f28-2b1d071b2adc")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R8")
 					(unit 1)
@@ -7394,7 +7394,7 @@
 			(uuid "576b587e-2873-4a50-9ca7-24020ddaeaac")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R5")
 					(unit 1)
@@ -7517,7 +7517,7 @@
 			(uuid "c8bfa5be-7e09-442b-8399-ce8d7754a14a")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J6")
 					(unit 1)
@@ -7595,7 +7595,7 @@
 			(uuid "0565da08-ff59-437a-a43a-567734d44aab")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R9")
 					(unit 1)
@@ -7672,7 +7672,7 @@
 			(uuid "0f280d35-0d4b-4c18-afda-47172f2251c0")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "#FLG03")
 					(unit 1)
@@ -7762,7 +7762,7 @@
 			(uuid "1f171f70-482d-4643-956d-398a11ab45ce")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "U5")
 					(unit 1)
@@ -7841,7 +7841,7 @@
 			(uuid "df52d525-e770-4722-81b5-f8cf447b2b5e")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R2")
 					(unit 1)
@@ -7918,7 +7918,7 @@
 			(uuid "24057912-b6c5-477b-904c-fe37994dd77f")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "#FLG02")
 					(unit 1)
@@ -7994,7 +7994,7 @@
 			(uuid "8e3890c4-9aff-40f2-91bb-d16643a3f772")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J8")
 					(unit 1)
@@ -8072,7 +8072,7 @@
 			(uuid "db1c54e9-2314-4b44-910e-632216c5bab0")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C3")
 					(unit 1)
@@ -8151,7 +8151,7 @@
 			(uuid "e6b7840e-5150-4506-8151-4c4241b60d52")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "D1")
 					(unit 1)
@@ -8227,7 +8227,7 @@
 			(uuid "5c3f7063-180b-4090-b072-ad0f34737dd8")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J11")
 					(unit 1)
@@ -8303,7 +8303,7 @@
 			(uuid "b9091917-1f40-4ebf-938c-89b01171607b")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J5")
 					(unit 1)
@@ -8381,7 +8381,7 @@
 			(uuid "b64aa8e2-f255-4de1-adfa-c02d26f1c5db")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C6")
 					(unit 1)
@@ -8457,7 +8457,7 @@
 			(uuid "6722e072-d8b5-4827-b60c-98f1b7d4bfc5")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J9")
 					(unit 1)
@@ -8535,7 +8535,7 @@
 			(uuid "5878c997-840a-4994-8553-64ce9de7c67b")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C5")
 					(unit 1)
@@ -8616,7 +8616,7 @@
 			(uuid "12dc16b1-e8aa-4766-a6fa-57f67cae17a0")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "D3")
 					(unit 1)
@@ -8695,7 +8695,7 @@
 			(uuid "4a8d8330-79b4-4b71-a0e8-169e29c212ca")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C8")
 					(unit 1)
@@ -8773,7 +8773,7 @@
 			(uuid "99e6cc96-c90f-4042-b2b1-cac39e206ced")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R14")
 					(unit 1)
@@ -8852,7 +8852,7 @@
 			(uuid "9985efea-213f-4a1b-8792-a55918ddcb45")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R1")
 					(unit 1)
@@ -8949,7 +8949,7 @@
 			(uuid "323d3eaa-0d83-4c4e-8f2d-5b3cdc49d1af")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "U2")
 					(unit 1)
@@ -9039,7 +9039,7 @@
 			(uuid "94824bb4-bc4a-4d1d-b0bc-0bd58ec4d92e")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "U4")
 					(unit 1)
@@ -9118,7 +9118,7 @@
 			(uuid "c55a56fc-7782-431f-ad0a-c4b3687b6970")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "RTERM1")
 					(unit 1)
@@ -9196,7 +9196,7 @@
 			(uuid "956c07f4-32d6-416c-8284-3b33e029456e")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C7")
 					(unit 1)
@@ -9274,7 +9274,7 @@
 			(uuid "338f9639-a762-4377-bdfc-3e44dfef2f09")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R10")
 					(unit 1)
@@ -9352,7 +9352,7 @@
 			(uuid "a6aa1477-7891-4dff-baa0-58cde4e26593")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C12")
 					(unit 1)
@@ -9430,7 +9430,7 @@
 			(uuid "567a5db8-8a19-4058-934a-b6f9606915c5")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R12")
 					(unit 1)
@@ -9509,7 +9509,7 @@
 			(uuid "3d9c39f8-6a66-47f5-aa02-94b71475f8f9")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "R3")
 					(unit 1)
@@ -9594,7 +9594,7 @@
 			(uuid "49864b13-f48c-44db-8951-dbf27f54b8d6")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "L2")
 					(unit 1)
@@ -9670,7 +9670,7 @@
 			(uuid "81a35e5a-f682-4b57-b554-48da82c0b7b8")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "#FLG01")
 					(unit 1)
@@ -9748,7 +9748,7 @@
 			(uuid "80222753-b47a-4053-99aa-b6cf205edcef")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "C1")
 					(unit 1)
@@ -9827,7 +9827,7 @@
 			(uuid "ec1d06cf-6f30-4f97-b785-b2c9ab51b09a")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "L1")
 					(unit 1)
@@ -9903,7 +9903,7 @@
 			(uuid "9d3ccf70-af70-4d1e-9e10-98829baf8d63")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J10")
 					(unit 1)
@@ -9999,7 +9999,7 @@
 			(uuid "e8135a9c-d936-432e-a258-034e0d9fab71")
 		)
 		(instances
-			(project "CraftBridge_Universal_Node_RevA_Freeze_Candidate"
+			(project "CraftBridge_Universal_Node_RevA"
 				(path "/7dbba9a9-1557-4e39-832a-70f0ecaad674"
 					(reference "J7")
 					(unit 1)

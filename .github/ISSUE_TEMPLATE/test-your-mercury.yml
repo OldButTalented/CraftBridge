@@ -1,4 +1,4 @@
-name: Test your Mercury / Add your ECU
+name: Test your Mercury or MerCruiser / Add your ECU
 description: Submit a concise CraftBridge compatibility test report for maintainer review.
 title: "[Compatibility]: "
 body:
@@ -11,8 +11,8 @@ body:
   - type: input
     id: engine_model
     attributes:
-      label: Mercury engine model
-      placeholder: Example: Mercury 40 EFI FourStroke
+      label: Mercury or MerCruiser engine model
+      placeholder: "Example: Mercury 40 EFI FourStroke or MerCruiser 350 MAG MPI"
     validations:
       required: true
 
@@ -29,13 +29,13 @@ body:
     attributes:
       label: ECU / ECM family or part number
       description: Provide this only if known. Do not provide the engine serial number.
-      placeholder: Example: ECM-555/PCM-555 family
+      placeholder: "Example: ECM-555 or ECM0718 (if known)"
 
   - type: input
     id: craftbridge_version
     attributes:
       label: CraftBridge version
-      placeholder: Example: Motor Node Web v2.0.0
+      placeholder: "Example: Motor Node Web Mercury ECM555 v2.0.0 or MerCruiser ECM0718 v2.0.0"
     validations:
       required: true
 
@@ -60,7 +60,7 @@ body:
     attributes:
       label: CAN bitrate
       description: Enter the bitrate if known.
-      placeholder: Example: 250 kbit/s
+      placeholder: "Example: 250 kbit/s"
 
   - type: textarea
     id: test_conditions
@@ -74,7 +74,7 @@ body:
     id: repetitions
     attributes:
       label: Number of test runs
-      placeholder: Example: 3
+      placeholder: "Example: 3"
     validations:
       required: true
 
@@ -92,7 +92,7 @@ body:
     attributes:
       label: CAN missed / overrun / bus
       description: If available, enter the three diagnostics counters.
-      placeholder: Example: 0 / 0 / 0
+      placeholder: "Example: 0 / 0 / 0"
 
   - type: dropdown
     id: overall_result

@@ -85,7 +85,7 @@ Used for:
 
 - ESP-NOW reception from the Motor Node
 - local display
-- future NMEA 2000 output
+- NMEA 2000 output
 
 AliExpress:
 
@@ -99,7 +99,7 @@ The Instrument Node uses a CAN transceiver for NMEA 2000 communication.
 
 This is currently part of the development setup.
 
-The [Instrument Node Display + NMEA 2000 firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) is available; final physical NMEA 2000 verification remains pending.
+The [Instrument Node Display + NMEA 2000 firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) is released. ESP-NOW, display and NMEA 2000 have passed bench tests; physical plotter and installation verification remain pending.
 
 As with the Motor Node, the ESP32 GPIO pins must not be connected directly to CAN-H or CAN-L.
 
@@ -134,7 +134,7 @@ AliExpress:
 
 The display is used for development and local engine-data presentation.
 
-The Instrument Node is intended to support both local display and NMEA 2000 output using the same firmware.
+The Instrument Node supports both local display and NMEA 2000 output using the same firmware.
 
 ---
 
@@ -161,7 +161,7 @@ AliExpress:
 
 # Minimum hardware for testing a Motor Node on a real engine
 
-To test whether CraftBridge can read data from a SmartCraft-equipped Mercury engine, you do **not** need the complete bench setup.
+To test whether CraftBridge can read data from a SmartCraft-equipped Mercury or MerCruiser engine, you do **not** need the complete bench setup.
 
 The minimum hardware is:
 
@@ -207,7 +207,7 @@ Do **not** connect SmartCraft 12 V directly to an ESP32 development board.
 
 For development and compatibility testing, the ESP32-S3 can be powered from USB while sharing ground with the SmartCraft CAN transceiver.
 
-The final CraftBridge hardware will use a protected power supply designed for operation from the boat's electrical system.
+The [Universal Node RevA](hardware/Universal_Node_RevA/) design includes a protected ignition supply. Prototype manufacturing and physical electrical validation are pending.
 
 AliExpress:
 
@@ -244,11 +244,11 @@ OLED I2C address:
 
 ---
 
-# Development status
+# Hardware and firmware status
 
 This page documents the inexpensive mockup hardware used during CraftBridge development.
 
-The [Universal Node RevA](hardware/Universal_Node_RevA/) design, prototype production files and enclosure design are available with their documented verification status. The [Instrument Node firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) is released with physical NMEA 2000 verification pending.
+The [Universal Node RevA](hardware/Universal_Node_RevA/) design and prototype production files are released. The PCB is 80 × 40 × 1.6 mm. The enclosure has been printed and tested, with PCB fit confirmed by Kenneth. The [Instrument Node firmware](releases/Instrument_Node_Display_NMEA2000_v1_0_0/) is released with ESP-NOW, display and NMEA 2000 bench verified; physical plotter and installation verification remain pending.
 
 Production wiring harness, manufactured PCB and permanent marine installation acceptance remain pending.
 

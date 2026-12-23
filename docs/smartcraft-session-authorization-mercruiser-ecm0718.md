@@ -1,6 +1,6 @@
 # SmartCraft session authorization handshake - MerCruiser
 
-This document shows the complete observed 29-step startup interval from a SmartCraft Mobile capture on a 2020 MerCruiser 350 MAG MPI (reported ECM-555 family).
+This document shows the complete observed 29-step startup interval from a SmartCraft Mobile capture on a 2020 MerCruiser 350 MAG MPI Bravo FWC (preliminary ECM0718 identification; exact ECU identity pending confirmation).
 
 The directed exchange pattern was confirmed in 11 independent captured startups. The existing response calculation produced 35/35 exact offline matches with the documented MerCruiser parameters. **Physical standalone operation by CraftBridge on this engine remains unverified.** This is an observed capture transcript, not an official protocol specification or a physically validated MerCruiser replay procedure.
 
